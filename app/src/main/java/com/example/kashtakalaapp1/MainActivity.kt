@@ -21,7 +21,7 @@ data class Furniture(
     val price: String,
     val image: Int
 )
-
+//test
 // ==========================================
 // MAIN ACTIVITY
 // ==========================================
