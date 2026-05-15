@@ -14,7 +14,7 @@ import androidx.recyclerview.widget.RecyclerView
 // ==========================================
 // DATA CLASS
 // ==========================================
-
+// update
 data class Furniture(
     val name: String,
     val description: String,
